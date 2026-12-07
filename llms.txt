@@ -35,6 +35,7 @@ Magistral IT робить мобільні застосунки та інтер�
 - [Як ми працюємо з Claude: порядок, який тримає проєкт](https://magistral-it.com/ua/blog/yak-my-pratsiuiemo-z-claude/)
 - [Тренди вебдизайну 2027: п’ять напрямків і що з них брати малому бізнесу](https://magistral-it.com/ua/blog/trendy-vebdyzainu-2027/)
 - [Постквантовий грудень: що сталося зі шифруванням і що перевірити власнику сайту](https://magistral-it.com/ua/blog/postkvantova-kryptohrafiia-anbs/)
+- [Наш постквантовий план: що ми перевіримо в Голоснику перед міжнародним релізом](https://magistral-it.com/ua/blog/postkvantovyi-plan-holosnyka/)
 
 ## Мінісеріал «Навіщо ми зробили Голосник»
 
@@ -69,7 +70,8 @@ Magistral IT is an IT agency building mobile apps and web solutions for business
 - [How we work with Claude: the routine that holds a project together](https://magistral-it.com/en/blog/how-we-work-with-claude/)
 - [Web design trends 2027: five directions and what a small business should take](https://magistral-it.com/en/blog/web-design-trends-2027/)
 - [The post-quantum December: what happened to encryption and what a site owner should check](https://magistral-it.com/en/blog/post-quantum-cryptography-nsa/)
+- [Our post-quantum plan: what we will check in Holosnyk before the international release](https://magistral-it.com/en/blog/post-quantum-plan-holosnyk/)
 
 ## Мови
 
-Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/), форма замовлення (/pl/order/), блог із п’ятнадцятьма статтями (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
+Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/), форма замовлення (/pl/order/), блог із шістнадцятьма статтями (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
