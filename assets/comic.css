@@ -119,6 +119,15 @@ a{color:inherit}
 .rv.in{animation:rise .8s cubic-bezier(.2,.7,.2,1) var(--dl,0s) backwards}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 .fit{transform-box:fill-box;transform-origin:center}
+/* scroll-led drawing (comic.js adds .drive): the script moves the pencil, CSS only pops bubbles */
+.drive.play .d,.drive.play .pop{animation:none}
+.drive .pop.wait{opacity:0}
+.drive .pop.on{animation:pop .6s cubic-bezier(.2,.9,.3,1.2) backwards}
+.drive.hold,.drive.hold *{animation-play-state:paused!important}
+/* a pencil seam is drawn across the page between chapters, in place of the static dashed rule */
+.seamed{position:relative;border-top-color:transparent!important}
+.seam{position:absolute;left:0;top:-3px;width:100%;height:10px;overflow:visible;pointer-events:none}
+.seam path{fill:none;stroke:color-mix(in srgb,var(--ink) 34%,transparent);stroke-width:2;stroke-linecap:round;stroke-dasharray:9 7}
 /* blocks off screen keep their looping animations on hold */
 .paused,.paused *{animation-play-state:paused!important}
 
