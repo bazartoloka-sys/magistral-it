@@ -1,0 +1,64 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Send every URL from sitemap.xml'
+        type: boolean
+        default: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect URLs and ping IndexNow
+        env:
+          HOST: magistral-it.com
+          KEY: 8556cd853cb556f6b95555db20d5af58
+          BEFORE: ${{ github.event.before }}
+          ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.all }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, time, urllib.request
+          host, key = os.environ['HOST'], os.environ['KEY']
+          before = os.environ.get('BEFORE') or ''
+          sitemap = open('sitemap.xml', encoding='utf-8').read()
+          known = re.findall(r'<loc>(.*?)</loc>', sitemap)
+          if os.environ.get('ALL') == 'true' or not before or set(before) == {'0'}:
+              urls = known
+          else:
+              out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', before, 'HEAD'],
+                                   capture_output=True, text=True, check=True).stdout.split()
+              urls = []
+              for f in out:
+                  if f == 'sitemap.xml' or not f.endswith('index.html'):
+                      continue
+                  u = 'https://%s/%s' % (host, f[:-len('index.html')])
+                  if u in known:
+                      urls.append(u)
+          urls = sorted(set(urls))
+          print('URLs to send:', len(urls))
+          for u in urls:
+              print(' ', u)
+          if not urls:
+              raise SystemExit(0)
+          time.sleep(120)  # let Cloudflare finish deploying the new pages
+          body = json.dumps({'host': host, 'key': key,
+                             'keyLocation': 'https://%s/%s.txt' % (host, key),
+                             'urlList': urls[:10000]}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  print('IndexNow answered', r.status)
+          except urllib.error.HTTPError as e:
+              print('IndexNow answered', e.code, e.read().decode()[:300])
+              raise SystemExit(1)
+          PY
