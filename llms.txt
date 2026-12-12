@@ -11,6 +11,14 @@ Magistral IT робить мобільні застосунки та інтер�
 - [Безкоштовний мікросайт для продавців TikTok та Instagram](https://magistral-it.com/ua/mikrosait/): вітрина з вбудованим Голосником.
 - [Інструкція: як зареєструвати мікросайт](https://magistral-it.com/ua/mikrosait/instruktsiya/): покроково, зі скриншотами.
 
+## Послуги
+
+- [Послуги та ціни](https://magistral-it.com/ua/poslugy/): усі послуги з цінами «від».
+- [Мобільні додатки](https://magistral-it.com/ua/poslugy/mobilni-dodatky/): Android та iOS з одного коду: замовлення, оплата, бонуси, сповіщення. Від 80 000 грн.
+- [Інтернет-магазини та маркетплейси](https://magistral-it.com/ua/poslugy/marketpleisy/): Вітрини, кабінети продавців, доставка й оплата, продаж наживо. Від 30 000 грн.
+- [Дзвінки, відео й месенджери](https://magistral-it.com/ua/poslugy/dzvinky-ta-mesendzhery/): Кнопка дзвінка на сайт, чат-боти, власні дзвінки й відео. Від 3 000 грн.
+- [Бекенд та інтеграції](https://magistral-it.com/ua/poslugy/bekend-intehratsii/): Оплата, доставка, каса, склад і CRM в одній системі. Від 8 000 грн.
+
 ## Ключові сторінки
 
 - [Історія Magistral IT](https://magistral-it.com/ua/): як ми працюємо, у вигляді коміксу.
