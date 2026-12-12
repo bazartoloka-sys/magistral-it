@@ -108,13 +108,19 @@ a{color:inherit}
 @keyframes steam{to{stroke-dashoffset:-20}}
 
 /* motion: every scene is complete at rest; .play only replays it */
-.play .d{stroke-dasharray:1;animation:draw var(--t,1.3s) ease-out var(--dl,0s) backwards}
+/* lines carry their pencil wobble in the geometry (no live filter); drawing runs --k times slower
+   with a hand-like ease, the fill shows up once its outline is drawn. Scenes timed by hand set --k:1. */
+.play .d{stroke-dasharray:1;animation:drawf calc(var(--t,1.3s)*var(--k,1.6)) cubic-bezier(.45,.05,.3,1) calc(var(--dl,0s)*var(--k,1.6)) backwards}
 @keyframes draw{from{stroke-dashoffset:1}}
-.play .pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.2) var(--dl,0s) backwards}
+@keyframes drawf{0%{stroke-dashoffset:1;fill-opacity:0}70%{fill-opacity:0}100%{stroke-dashoffset:0;fill-opacity:1}}
+.smooth,.sk,svg.dev{--k:1}
+.play .pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.2) calc(var(--dl,0s)*var(--k,1.6)) backwards}
 @keyframes pop{from{opacity:0;transform:translateY(10px)}}
 .rv.in{animation:rise .8s cubic-bezier(.2,.7,.2,1) var(--dl,0s) backwards}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 .fit{transform-box:fill-box;transform-origin:center}
+/* blocks off screen keep their looping animations on hold */
+.paused,.paused *{animation-play-state:paused!important}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}

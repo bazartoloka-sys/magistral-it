@@ -21,6 +21,15 @@
   watch(document.querySelectorAll('.scene'), 'play', 0.3);
   watch(document.querySelectorAll('.rv'), 'in', 0.15);
 
+  // Hold every animation of a scene (and the bird sky) while it is off screen.
+  if (!reduce && 'IntersectionObserver' in window) {
+    var hold = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { e.target.classList.toggle('paused', !e.isIntersecting); });
+    }, { rootMargin: '80px 0px' });
+    var live = document.querySelectorAll('.scene, .sky, .lean');
+    for (var h = 0; h < live.length; h++) hold.observe(live[h]);
+  }
+
   // Remember the chosen language for the root page.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-lang]');
