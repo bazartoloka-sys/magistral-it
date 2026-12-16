@@ -24,7 +24,7 @@ Magistral IT робить мобільні застосунки та інтер�
 - [Історія Magistral IT](https://magistral-it.com/ua/): як ми працюємо, у вигляді коміксу.
 - [Кейси](https://magistral-it.com/ua/cases/): Базар Толока та Голосник.
 - [Кейс Базар Толока](https://magistral-it.com/ua/cases/bazar-toloka/): маркетплейс для малого бізнесу, фіксована підписка, 0% комісії, застосунок на Flutter.
-- [Кейс Голосник](https://magistral-it.com/ua/cases/holosnyk/): месенджер і дзвінки без номера телефону, наскрізне шифрування, віджет дзвінків для сайтів і Bot API для партнерів.
+- [Кейс Голосник](https://magistral-it.com/ua/cases/holosnyk/): месенджер і дзвінки без номера телефону, наскрізне шифрування, віджет дзвінків для сайтів, Bot API для партнерів і конектор «ШІ Журналіст» для Claude, що веде канал після схвалення людини.
 - [Замовити рішення](https://magistral-it.com/ua/order/): форма замовлення.
 - [Блог](https://magistral-it.com/ua/blog/): статті для замовників застосунків і продавців.
 
@@ -67,7 +67,7 @@ Magistral IT is an IT agency building mobile apps and web solutions for business
 - [Story of Magistral IT](https://magistral-it.com/en/): how we work, told as a comic.
 - [Cases](https://magistral-it.com/en/cases/): Bazar Toloka and Holosnyk.
 - [Case: Bazar Toloka](https://magistral-it.com/en/cases/bazar-toloka/): marketplace for small businesses, fixed subscription, 0% commission, Flutter app.
-- [Case: Holosnyk](https://magistral-it.com/en/cases/holosnyk/): messenger and calls without a phone number, end-to-end encryption, call widget for websites and a Bot API for partners.
+- [Case: Holosnyk](https://magistral-it.com/en/cases/holosnyk/): messenger and calls without a phone number, end-to-end encryption, call widget for websites, a Bot API for partners and the “AI Journalist” connector for Claude that runs a channel with human approval.
 - [Free micro-site for TikTok and Instagram sellers](https://magistral-it.com/en/mikrosait/): a storefront with built-in Holosnyk calls and chat. Outside Ukraine the promo is valid from 1 February 2027; requests are accepted now.
 - [Blog](https://magistral-it.com/en/blog/): articles for app buyers and sellers.
 - [How much does a mobile app cost](https://magistral-it.com/en/blog/how-much-does-a-mobile-app-cost/)
