@@ -31,6 +31,7 @@ Magistral IT робить мобільні застосунки та інтер�
 ## Статті
 
 - [Скільки коштує мобільний додаток](https://magistral-it.com/ua/blog/skilky-koshtuye-dodatok/)
+- [Скільки коштує інтернет-магазин або маркетплейс](https://magistral-it.com/ua/blog/skilky-koshtuye-internet-mahazyn/)
 - [Скільки часу займає розробка додатка](https://magistral-it.com/ua/blog/skilky-chasu-rozrobka-dodatka/)
 - [Що таке MVP](https://magistral-it.com/ua/blog/shcho-take-mvp/)
 - [Як вибрати розробника додатків](https://magistral-it.com/ua/blog/yak-vybraty-rozrobnyka/)
@@ -71,6 +72,7 @@ Magistral IT is an IT agency building mobile apps and web solutions for business
 - [Free micro-site for TikTok and Instagram sellers](https://magistral-it.com/en/mikrosait/): a storefront with built-in Holosnyk calls and chat. Outside Ukraine the promo is valid from 1 February 2027; requests are accepted now.
 - [Blog](https://magistral-it.com/en/blog/): articles for app buyers and sellers.
 - [How much does a mobile app cost](https://magistral-it.com/en/blog/how-much-does-a-mobile-app-cost/)
+- [How much does an online store or marketplace cost](https://magistral-it.com/en/blog/how-much-does-an-online-store-cost/)
 - [How long does app development take](https://magistral-it.com/en/blog/how-long-does-app-development-take/)
 - [App or website for business](https://magistral-it.com/en/blog/app-or-website-for-business/)
 - [What is an MVP](https://magistral-it.com/en/blog/what-is-an-mvp/)
@@ -92,4 +94,4 @@ Magistral IT is an IT agency building mobile apps and web solutions for business
 
 ## Мови
 
-Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/, з окремими сторінками /pl/cases/bazar-toloka/ і /pl/cases/holosnyk/), форма замовлення (/pl/order/), блог із дев’ятнадцятьма статтями (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
+Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/, з окремими сторінками /pl/cases/bazar-toloka/ і /pl/cases/holosnyk/), форма замовлення (/pl/order/), блог із двадцятьма статтями (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
