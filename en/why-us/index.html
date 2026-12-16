@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Why Magistral IT: we build our own products — Magistral IT</title>
+<meta name="description" content="Magistral IT runs its own products, Bazar Toloka and Holosnyk, names its technologies and prices openly and shows results after every stage. Widgets, bots and a connector for partners.">
+<link rel="canonical" href="https://magistral-it.com/en/why-us/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Magistral IT">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Why Magistral IT: we build our own products — Magistral IT">
+<meta property="og:description" content="Magistral IT runs its own products, Bazar Toloka and Holosnyk, names its technologies and prices openly and shows results after every stage. Widgets, bots and a connector for partners.">
+<meta property="og:url" content="https://magistral-it.com/en/why-us/">
+<meta property="og:image" content="https://magistral-it.com/assets/og/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="uk" href="https://magistral-it.com/ua/chomu-my/">
+<link rel="alternate" hreflang="en" href="https://magistral-it.com/en/why-us/">
+<link rel="alternate" hreflang="pl" href="https://magistral-it.com/pl/dlaczego-my/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Neucha&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/comic.css">
+<style>
+.intro{padding-block:clamp(24px,4vw,48px) clamp(28px,4vw,48px)}
+.intro .kicker{margin-bottom:14px}
+.intro .lead{margin-top:18px}
+.crumbs{font:400 .82rem/1.4 var(--f-mono);color:var(--graphite);margin-bottom:10px}
+.crumbs a{color:inherit}
+.blk{padding-block:clamp(36px,5vw,64px);border-top:2px dashed color-mix(in srgb,var(--ink) 28%,transparent)}
+.blk h2{margin-bottom:22px}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 28px}
+.facts li{position:relative;padding-left:26px;min-width:0}
+.facts li::before{content:"";position:absolute;left:0;top:.5em;width:13px;height:13px;background:var(--hl);border:2px solid var(--ink);border-radius:50% 45% 52% 48%}
+.facts b{display:block;font:400 1.25rem/1.2 var(--f-display)}
+.facts span{color:var(--graphite);font-size:.97rem;line-height:1.5}
+.ptab{position:relative}
+.mgr{display:block;overflow:visible;width:150px;height:auto;margin:0 0 -2px 6px}
+.mgr .pd{display:none}
+.tframe{position:relative}
+.tdraw{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.tframe.drawn .price{position:relative;border:0}
+.tframe.drawn .price th,.tframe.drawn .price td{border:0;padding:.85rem 1rem}
+.tframe.drawn .price thead th{background:none}
+.tframe.drawn .price tbody th{background:none;color:var(--ink);font:400 1.3rem/1.2 var(--f-display);letter-spacing:0;text-transform:none}
+.tframe.drawn .price td b{background:linear-gradient(transparent 58%,var(--hl-soft) 58% 90%,transparent 90%);padding:0 .1em}
+@media (min-width:900px){.ptab{display:grid;grid-template-columns:184px minmax(0,1fr);align-items:end}.mgr{width:184px;margin:0}.mgr .pd{display:inline}.mgr .pm{display:none}}
+.tbl{overflow-x:auto}
+.price{width:100%;border-collapse:collapse;border:2px solid var(--ink);font-size:1rem}
+.price th,.price td{border:2px solid var(--ink);padding:.7rem .9rem;text-align:left;vertical-align:top}
+.price th{font:500 .78rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:var(--hl);color:var(--hl-ink)}
+.price td b{white-space:nowrap}
+.pnote{margin-top:14px;color:var(--graphite);max-width:70ch}
+.steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px 26px;counter-reset:s}
+.steps4 li{counter-increment:s}
+.steps4 li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border:2px solid var(--ink);border-radius:50%;background:var(--hl);color:var(--hl-ink);font:500 .9rem/1 var(--f-mono);margin-bottom:8px}
+.steps4 b{display:block;font:400 1.25rem/1.2 var(--f-display)}
+.steps4 span{color:var(--graphite);font-size:.97rem;line-height:1.5}
+.faq details{border-bottom:2px solid var(--ink);padding:.9rem 0}
+.faq summary{cursor:pointer;font:600 1.05rem/1.35 var(--f-body)}
+.faq details p{margin:.6rem 0 0;color:var(--graphite);max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.card{border:2px solid var(--ink);border-radius:14px;padding:20px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;gap:10px}
+.card h2{font-size:1.6rem;margin:0}
+.card p{margin:0;color:var(--graphite)}
+.card .from{font:500 .95rem/1.3 var(--f-mono);color:var(--ink)}
+.card .btn{align-self:flex-start;margin-top:auto}
+.blk .row{margin-top:24px}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "AboutPage",
+   "name": "Why Magistral IT: we build our own products — Magistral IT",
+   "url": "https://magistral-it.com/en/why-us/",
+   "about": {
+    "@id": "https://magistral-it.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://magistral-it.com/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Why us",
+     "item": "https://magistral-it.com/en/why-us/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="logo" href="../" aria-label="Magistral IT">
+    <svg viewBox="0 0 34 34" aria-hidden="true"><g><path class="ln fl" d="M4.5 28.8l1.4-4 1.4-3.9 4-3.9 3.9-4.2 4-3.9 4.1-3.7 2.4 2.8 2.5 2.8-4.1 3.7-4.1 3.9-4.1 4.3-3.9 3.7-3.7 1.1z"/><path class="ln" d="M7.3 20.9l2.4 2.7 2.3 2.8M20.3 8l2.4 2.9 2.4 2.7"/><path class="ln hlf" d="M23.3 5.2l2.4 2.8 2.5 2.8 2-2.1-2.5-2.7-2.5-2.8z"/></g></svg>
+    <span>Magistral<b>IT</b></span>
+  </a>
+  <nav class="nav" aria-label="Site sections">
+    <a href="../">Story</a>
+    <a href="../services/">Services</a>
+    <a href="./" aria-current="page">Why us</a>
+    <a href="../cases/">Cases</a>
+    <a href="../blog/">Blog</a>
+    <a href="../order/">Order</a>
+    <span class="langs" aria-label="Language">
+      <a href="../../ua/chomu-my/" data-lang="ua" hreflang="uk" lang="uk">UA</a>
+      <a href="./" data-lang="en" hreflang="en" aria-current="true">EN</a>
+      <a href="../../pl/dlaczego-my/" data-lang="pl" hreflang="pl" lang="pl">PL</a>
+    </span>
+  </nav>
+</header>
+
+<main>
+<section class="wrap intro">
+  <p class="crumbs"><a href="../">Home</a> / Why us</p>
+  <p class="kicker">Magistral IT</p>
+  <h1>Why <span class="mark">Magistral IT</span></h1>
+  <p class="lead">We don't just take orders. Every day we develop our own products, the Bazar Toloka marketplace and the Holosnyk messenger, and we offer clients the same solutions they run on.</p>
+</section>
+
+<section class="blk"><div class="wrap">
+  <h2>We build our own products</h2>
+  <ul class="facts">
+    <li><b><a href="../cases/bazar-toloka/">Bazar Toloka</a></b><span>A marketplace for small businesses with live selling. A fixed subscription and 0% commission on sales.</span></li>
+    <li><b><a href="../cases/holosnyk/">Holosnyk</a></b><span>A messenger and calls without a phone number, with end-to-end encryption, a call widget for websites and a Bot API.</span></li>
+    <li><b>What it gives you</b><span>The solution we offer already works for us. We found and fixed the mistakes on our own products, not on yours.</span></li>
+  </ul>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2>We name our technologies openly</h2>
+  <ul class="facts">
+    <li><b>Flutter</b><span>Android, iOS and web from one codebase. That is how the Bazar Toloka app is built.</span></li>
+    <li><b>WebRTC</b><span>Calls and video directly between people, with end-to-end encryption.</span></li>
+    <li><b>Our own relays on Hetzner</b><span>Servers in different regions, so a call goes through from anywhere on the planet.</span></li>
+    <li><b>Cloudflare</b><span>Sites and light services run close to the visitor and open fast.</span></li>
+  </ul>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2>Prices known in advance</h2>
+  <p class="lead">Every service shows a starting price, and our articles explain what it is made of. We give the exact figure and timeline after a 30-minute call, before any work starts.</p>
+  <div class="row">
+    <a class="btn" href="../services/">Services and prices</a>
+    <a class="btn ghost" href="../blog/how-much-does-a-mobile-app-cost/">How much an app costs</a>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2>How we work</h2>
+  <ol class="steps4">
+    <li><b>A call</b><span>30 minutes about your task, without technical jargon.</span></li>
+    <li><b>An estimate</b><span>Price, timeline and stages in writing, before work starts.</span></li>
+    <li><b>Stages you can see</b><span>You see the first screens in the first week, then a result after every stage.</span></li>
+    <li><b>Launch and support</b><span>We publish, watch how it runs and keep improving it.</span></li>
+  </ol>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <h2>For developers and resellers</h2>
+  <p class="lead">We are looking for developers and studios who will install our solutions for their clients.</p>
+  <ul class="facts">
+    <li><b>Call and chat widget</b><span>A Holosnyk button for a client's website, like the one at the bottom of this page.</span></li>
+    <li><b>Bot API</b><span>Bots that post to Holosnyk channels, for example requests from website forms.</span></li>
+    <li><b><a href="../cases/holosnyk/#ai-journalist">“AI Journalist” connector</a></b><span>Claude runs a Holosnyk channel, and a person approves the posts.</span></li>
+  </ul>
+  <div class="row">
+    <a class="btn" href="../order/">Discuss a project</a>
+    <a class="btn ghost" href="../cases/holosnyk/#partners">Become a partner</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="wrap foot">
+  <!-- contact-widget -->
+  <div class="contact-widget"><p class="contact-label">Contact Magistral IT: call, video or chat</p>
+    <script src="https://messenger.golosnik.com.ua/w.js" data-w="9ZPP8V46" async></script></div>
+  <span>© 2026 Magistral IT</span>
+  <span><a href="../">Story</a> · <a href="../order/">Order</a> · <a href="../../ua/pay/" hreflang="uk">Payment details</a> · magistral-it.com</span>
+  <span>Toloka ecosystem: P2P messenger <a href="https://golosnik.com.ua/">Holosnyk</a> · marketplace <a href="https://bazar.in.ua/">Bazar Toloka</a> · developed by IT agency <a href="https://magistral-it.com/">Magistral IT</a></span>
+</footer>
+
+<script src="../../assets/comic.js"></script>
+</body>
+</html>
