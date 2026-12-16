@@ -1,9 +1,3 @@
-.git
-.gitignore
-.assetsignore
+worker.js
 wrangler.jsonc
-README.md
-tools
-partials
-node_modules
-CLAUDE.md
+.assetsignore
