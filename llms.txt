@@ -52,6 +52,7 @@ Magistral IT робить мобільні застосунки та інтер�
 - [Дзвінок продавцю прямо з сайту: кнопки «Аудіо» й «Відео» від Голосника, без номера і реєстрації](https://magistral-it.com/ua/blog/dzvinky-z-saitu-holosnyk/)
 - [ШІ-журналіст у Голоснику: публікуйте в каналі, просто розмовляючи з асистентом](https://magistral-it.com/ua/blog/shi-zhurnalist-holosnyk/)
 - [Viber обрав ChatGPT, Telegram так і не взяв Grok, а Голосник працює з Claude](https://magistral-it.com/ua/blog/shi-v-mesendzherakh-holosnyk-claude/)
+- [Боти проти ботів: як «війна роботів» перетворила інтернет на шум без людей](https://magistral-it.com/ua/blog/boty-proty-botiv/)
 
 ## Мінісеріал «Навіщо ми зробили Голосник»
 
@@ -95,7 +96,8 @@ Magistral IT is an IT agency building mobile apps and web solutions for business
 - [Call a seller right from the website: Holosnyk “Audio” and “Video” buttons, no phone number and no sign-up](https://magistral-it.com/en/blog/call-button-for-website-holosnyk/)
 - [AI journalist in Holosnyk: publish to your channel simply by talking to an assistant](https://magistral-it.com/en/blog/ai-journalist-holosnyk/)
 - [Viber chose ChatGPT, Telegram never got Grok, and Holosnyk works with Claude](https://magistral-it.com/en/blog/ai-in-messengers-holosnyk-claude/)
+- [Bots against bots: how a “war of the robots” turned the internet into noise with no people in it](https://magistral-it.com/en/blog/bots-vs-bots-dead-internet/)
 
 ## Мови
 
-Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/, з окремими сторінками /pl/cases/bazar-toloka/ і /pl/cases/holosnyk/), форма замовлення (/pl/order/), блог із двадцятьма однією статтею (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
+Основна версія українською (/ua/), повна англійська версія (/en/). Польською є головна історія (/pl/), кейси (/pl/cases/, з окремими сторінками /pl/cases/bazar-toloka/ і /pl/cases/holosnyk/), форма замовлення (/pl/order/), блог із двадцятьма двома статтями (/pl/blog/) і сторінка акції мікросайту (/pl/mikrosait/; за межами України акція діє з 1 лютого 2027, заявки приймаємо вже зараз), а також інструкція до нього (/pl/mikrosait/instrukcja/) та серія про Голосник із шести епізодів (/pl/holosnyk/).
